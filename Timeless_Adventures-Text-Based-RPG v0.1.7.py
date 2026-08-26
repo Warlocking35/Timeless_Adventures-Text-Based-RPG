@@ -401,7 +401,7 @@ def battle(player, enemy):
                 player.gold += victory_gold
                 print("You gained {} Gold".format(victory_gold))
                 print("You now have {} Gold".format(player.gold))
-                print("\n{} out of {} Exp".format(player.exp, player.max_exp))
+                print("\n{}/{} Exp".format(player.exp, player.max_exp))
                 input("\nPress ENTER to continue ")
                 break
         elif damage == "No":
@@ -445,7 +445,7 @@ if start == "Yes":
 
     while True:
         # Gaining Exp
-        option = input("\nChoose: Attack, Bag, Shop, Quit ").capitalize()
+        option = input("\nChoose: Attack, Bag, Shop, Quit: ").capitalize()
         if option == "Bag":
             open_bag(player)
             
